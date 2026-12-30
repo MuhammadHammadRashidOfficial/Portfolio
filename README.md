@@ -24,7 +24,7 @@ The tools section includes Cypress, Selenium, Playwright, Apache JMeter, Postman
 
 This is a static site and does not require a package installation or build step.
 
-## Preview locally
+<!-- ## Preview locally
 
 You can open `index.html` directly in a browser. To preview it over a local HTTP server instead, run this from the repository root:
 
@@ -32,7 +32,7 @@ You can open `index.html` directly in a browser. To preview it over a local HTTP
 python3 -m http.server 8000
 ```
 
-Then visit [http://localhost:8000](http://localhost:8000).
+Then visit [http://localhost:8000](http://localhost:8000). -->
 
 ## Project structure
 
